@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-12-04T17:43:45.970519+09:00",
+  "generatedAt": "2026-12-05T03:55:02.979383+09:00",
   "generationMode": "openai-luna-with-independent-template-fallback",
-  "requestedStart": "2026-12-04",
-  "requestedEnd": "2026-12-10",
+  "requestedStart": "2026-12-05",
+  "requestedEnd": "2026-12-11",
   "availableDates": [
-    "2026-12-04",
     "2026-12-05",
     "2026-12-06"
   ],
@@ -12,18 +11,17 @@
     "2026-12-07",
     "2026-12-08",
     "2026-12-09",
-    "2026-12-10"
+    "2026-12-10",
+    "2026-12-11"
   ],
   "lastAvailableDate": "2026-12-06",
   "warningDate": "2026-12-05",
   "generatedDates": [],
   "skippedDates": [
-    "2026-12-04",
     "2026-12-05",
     "2026-12-06"
   ],
   "generationByDate": {
-    "2026-12-04": "openai-gpt-5.6-luna-source-grounded-v3-dynamic-groups",
     "2026-12-05": "openai-gpt-5.6-luna-source-grounded-v3-dynamic-groups",
     "2026-12-06": "openai-gpt-5.6-luna-source-grounded-v3-dynamic-groups"
   },
