@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T06:53:39.104755+09:00",
+  "generatedAt": "2026-12-09T09:20:14.584902+09:00",
   "generationMode": "openai-luna-with-independent-template-fallback",
   "requestedStart": "2026-12-09",
   "requestedEnd": "2026-12-15",
@@ -33,7 +33,7 @@
     "2026-12-12": "openai-gpt-5.6-luna-source-grounded-v3-dynamic-groups",
     "2026-12-13": "openai-gpt-5.6-luna-source-grounded-v3-dynamic-groups",
     "2026-12-14": "openai-gpt-5.6-luna-source-grounded-v3-dynamic-groups",
-    "2026-12-15": "source-year-template-v3-dynamic-groups-luna-fallback"
+    "2026-12-15": "openai-gpt-5.6-luna-source-grounded-v3-dynamic-groups"
   },
   "sourceObservationChecks": 120
 }
