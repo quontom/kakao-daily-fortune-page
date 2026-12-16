@@ -1,15 +1,10 @@
 {
-  "updatedAt": "2026-12-16T16:21:23.283191+09:00",
-  "today": "2026-12-16",
+  "updatedAt": "2026-12-17T04:53:05.225153+09:00",
+  "today": "2026-12-17",
   "windowDays": 11,
   "pastDays": 5,
   "futureDays": 5,
   "dates": [
-    {
-      "date": "2026-12-11",
-      "label": "2026년 12월 11일",
-      "url": "https://quontom.github.io/kakao-daily-fortune-page/2026-12-11/"
-    },
     {
       "date": "2026-12-12",
       "label": "2026년 12월 12일",
@@ -34,6 +29,16 @@
       "date": "2026-12-16",
       "label": "2026년 12월 16일",
       "url": "https://quontom.github.io/kakao-daily-fortune-page/2026-12-16/"
+    },
+    {
+      "date": "2026-12-17",
+      "label": "2026년 12월 17일",
+      "url": "https://quontom.github.io/kakao-daily-fortune-page/2026-12-17/"
+    },
+    {
+      "date": "2026-12-18",
+      "label": "2026년 12월 18일",
+      "url": "https://quontom.github.io/kakao-daily-fortune-page/2026-12-18/"
     }
   ]
 }
