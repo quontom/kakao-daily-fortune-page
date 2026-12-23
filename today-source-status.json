@@ -1,17 +1,17 @@
 {
   "date": "2026-12-24",
-  "checkedAt": "2026-12-24T00:43:00.313327+09:00",
+  "checkedAt": "2026-12-24T05:49:40.526484+09:00",
   "sources": [
     {
       "provider": "askjiyun",
-      "available": false,
-      "errors": []
+      "available": true
     },
     {
       "provider": "joongboo",
-      "available": true
+      "available": false,
+      "skipped": true
     }
   ],
-  "selectedSource": "joongboo",
+  "selectedSource": "askjiyun",
   "ready": true
 }
