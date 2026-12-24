@@ -1,17 +1,19 @@
 {
-  "date": "2026-12-24",
-  "checkedAt": "2026-12-24T07:15:21.054222+09:00",
+  "date": "2026-12-25",
+  "checkedAt": "2026-12-25T00:45:05.060456+09:00",
   "sources": [
     {
       "provider": "askjiyun",
-      "available": true
+      "available": false,
+      "errors": [
+        "RuntimeError: Source article not found: 오늘의 운세, 12월 25일"
+      ]
     },
     {
       "provider": "joongboo",
-      "available": false,
-      "skipped": true
+      "available": true
     }
   ],
-  "selectedSource": "askjiyun",
+  "selectedSource": "joongboo",
   "ready": true
 }
